@@ -229,3 +229,15 @@ Copyright © 2026 ZETICUZ. All rights reserved.
 ---
 
 **Made with ❤️ by Sam using React, Vite & Tailwind CSS**
+
+---
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ZETIC7Z/zeticuz-portfolio&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/zeticuz-portfolio&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/zeticuz-portfolio&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ZETIC7Z/zeticuz-portfolio&type=Date" />
+ </picture>
+</a>
